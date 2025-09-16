@@ -7,7 +7,8 @@
 import sys
 import os
 # Build path to utils/
-module_dir = os.path.abspath(os.path.join("..", "papylio_kers"))
+module_dir = os.path.abspath(os.path.join("..","..", "papylio_kers"))
+print(module_dir)
 # Add to sys.path
 if module_dir not in sys.path:
     sys.path.append(module_dir)
@@ -43,12 +44,15 @@ experiment_path
 # start_gui()
 
 # Experiment import
-mainPath = r'D:\02 KyungLim_D\250909'
+
+#mainPath = r'D:\02 KyungLim_D\250909'
+mainPath = r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\ChJ_recent\Papylio example dataset'
+#load experiment:
 exp = ta.Experiment(mainPath)
+#print all the files:
 exp.print_files()
-
-
-file_selection = exp.files[exp.files.relativeFilePath.str.regex('Map')]
+#choose and print a selection:
+file_selection = exp.files[1:3]
 file_selection.print()
 
 
@@ -61,7 +65,7 @@ mapping_file.mapping.show(axis=axis, show_source=True)
 
 file_selection.movie.determine_temporal_background_correction(method='median')
 file_selection.movie.determine_spatial_background_correction()
-file_of_choice.movie.show_correction()
+file_selection.movie.show_correction()
 
 MT12L = file_selection[0:8]
 MT24L = file_selection[8:15]
