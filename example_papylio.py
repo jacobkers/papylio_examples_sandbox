@@ -48,6 +48,9 @@ test_file.show_traces(plot_variables=['intensity', 'FRET'],
                      ylims=[(0, 35000), (0, 1)],
                      colours=[('green', 'red'), ('blue')])
 #%% cell 9: plot grouped traces
+from matplotlib import pyplot as plt
+plt.close('all')
 import numpy as np
 molecule_indices = np.arange(0,50)
 test_file.intensity.sel(molecule=molecule_indices).plot(x='time', hue='channel', row='molecule', col_wrap=5)
+plt.show()
