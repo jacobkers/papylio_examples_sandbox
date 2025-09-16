@@ -1,6 +1,4 @@
-#%% cell 1: setup
-#JK: a bit of administration
-# #-------------------------------------------
+#%% cell 1: setup local -------------------------
 # set up autoreload on all files
 #%load_ext autoreload
 #%autoreload 2
@@ -8,37 +6,25 @@ import sys
 import os
 # Build path to utils/
 module_dir = os.path.abspath(os.path.join("..", "papylio_kers"))
-print(module_dir)
 # Add to sys.path
 if module_dir not in sys.path:
     sys.path.append(module_dir)
-#------------------------------------
+print(module_dir)
 
-# Import & settings
+#%% cell 1b: Import & settings
 import numpy as np
 from matplotlib import pyplot as plt
 import matplotlib as mpl
-import tqdm
-import xarray as xr
-import sys
 from pathlib import Path
-import random
-# sys.path.append(str(Path(__file__).parents[1]))
 import papylio as ta
-
 from papylio.experiment import Experiment
 from papylio.file import File
-# from papylio.molecule import Molecule
 from papylio.movie.movie import Movie
-import joblib
-from scipy.optimize import minimize
-from scipy.optimize import curve_fit
 mpl.use('Qt5Agg')
 mpl.rcParams['pdf.fonttype'] = 42
-
 if not 'experiment_path' in locals():
     experiment_path = Path.cwd().parent
-
+print('done')
 #%% cell 2: use gui (err):---------------------------------
 #from papylio.gui.start import start_gui
 #start_gui()
@@ -70,12 +56,14 @@ file_selection.movie.determine_temporal_background_correction(method='median')
 file_selection.movie.determine_spatial_background_correction()
 file_selection.movie.show_correction('spatial_background_correction')
 plt.show()
+
 #%% cell 6 end marker
 plt.close('all')
 #jk-projected on ori names:
 MT12L = file_selection[1:6]
 MT24L = file_selection[7:13]
 file_selection[0].show_average_image()
+plt.show()
 
 #%% cell 7 try one for checking
 plt.close('all')
