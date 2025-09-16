@@ -1,5 +1,19 @@
+
+#JK: a bit of administration
+# #-------------------------------------------
+# set up autoreload on all files
+#%load_ext autoreload
+#%autoreload 2
+import sys
+import os
+# Build path to utils/
+module_dir = os.path.abspath(os.path.join("..", "papylio_kers"))
+# Add to sys.path
+if module_dir not in sys.path:
+    sys.path.append(module_dir)
+#------------------------------------
+
 # Import & settings
-import papylio as ta
 import numpy as np
 from matplotlib import pyplot as plt
 import matplotlib as mpl
@@ -9,6 +23,8 @@ import sys
 from pathlib import Path
 import random
 # sys.path.append(str(Path(__file__).parents[1]))
+import papylio as ta
+
 from papylio.experiment import Experiment
 from papylio.file import File
 # from papylio.molecule import Molecule
