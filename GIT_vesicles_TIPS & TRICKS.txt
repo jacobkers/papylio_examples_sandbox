@@ -1,0 +1,151 @@
+C:\Users\jkerssemakers\OneDrive - Delft University of Technology\ChJ_recent\Papylio example dataset
+
+
+cheatsheet PyCharm
+go to → Python Interpreter.
+ Add
+choose Conda Environment.
+Options:Existing environment → point to the Python executable inside your conda env, e.g.:
+~/miniconda3/envs/myenv/bin/python   # Linux/macOS
+C:/Users/<you>/anaconda3/envs/myenv/python.exe   # Windows
+
+N
+
+
+
+terminal:
+`C:/Users/jkerssemakers/AppData/Local/miniconda3/_conda.exe init powershell
+
+
+
+
+
+Tips and Tricks---------------
+cd "C:/Users/jkerssemakers/OneDrive - Delft University of Technology/CD_recent/BN_CD25_Charu/analysis/CD23_vesicles/"
+git checkout Charu_project
+
+via miniconda: 
+env: use gbox
+
+(Win11 days: copy a key to new machine, worked
+Git bash:-----------------------
+* old machine:
+	ls -al ~/.ssh  [list]
+	cp ~/.ssh/id_ed25519 ~/.ssh/id_ed25519.pub M:/tnw/bn/cd/Shared/Jacob  [copy 2 files to shared -verify]
+	(remote: /mnt/shared=M:/tnw/bn/cd/Shared/Jacob)
+* go to new machine 
+copy down: 
+mkdir -p ~/.ssh
+cp M:/tnw/bn/cd/Shared/Jacob/id_ed25519 ~/.ssh/  [copy down]
+cp M:/tnw/bn/cd/Shared/Jacob/id_ed25519.pub ~/.ssh/
+fix permissions:
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/id_ed25519
+chmod 644 ~/.ssh/id_ed25519.pub
+start agent:
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+ssh -T git@github.com [test]
+after this, pushing worked
+
+(Win11 days: key generation that worked:
+Git bash:-----------------------
+ls -al ~/.ssh
+ssh-keygen -t ed25519 -C "jacobkerssemakers@gmail.com"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub [--> copy key to github-settings-new SSH key]
+ssh -T git@github.com [test]
+-----------------------------------
+
+
+
+#convert notebook to script (handy for debugging)
+jupyter nbconvert --to script Vesicles_pipeline.ipynb
+
+other, less used git actions------------------------------
+dicard local changes:
+git restore <filename>
+git restore .
+
+git fetch --all  :will get all remote branches
+then just use checkout
+t
+or, after playing around:
+git reset --hard origin/master
+
+
+%quick pull: 
+git pull 
+%quick commits:
+git add .
+git commit -m "COMMENT TO DESCRIBE THE INTENTION OF THE COMMIT"
+
+end: 
+git push origin master
+
+dicard local changes:
+git restore <filename>
+
+force overwrite local changes:
+1) git fetch --all
+2) git reset --hard origin/master
+
+nice:
+$ git log --pretty=format:"%h %s" --graph
+$ git log --pretty=format:"%C(auto)%h (%s, %ad)" --graph 
+$ git log --pretty=format:"%C(auto)%h (%s, %ad)"
+
+general intro:
+https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
+
+
+Setting up step by step ----------------------------2020
+paths&links
+
+git@github.com:https://github.com/jacobkers/CD20_Sandro.git.
+
+git bash: 
+cd D:/jkerssemakers/Dropbox/CD_recent/BN_CD23_Rafael/analysis
+git clone git@github.com:jacobkers/CD23_Rafa.git
+
+
+generating new SSH key--------------------------------------------
+ssh-keygen -t ed25519 -C "<comment>"
+already exists: C:/Users/jkerssemakers/.ssh
+cat ~/.ssh/id_ed25519.pub | clip
+go to: https://github.com/settings/keys (via avatar&settings); paste copied SSH
+
+
+
+...asks for password (same as MH project)
+-remove clone in GitHub dir (menu Repository in GitHub Desktop)
+Now, only clone on laptop is:
+C:/Users/jkerssemakers/Dropbox/CD_recent/BN_CD16_LuukLoeff/Autostepfinder
+
+
+
+
+
+Setting up----------------------end 2020 
+git clone git@github.com:jacobkers/CD20_Sandro.git
+...asks for password (same as MH project)
+
+it worked!
+
+-remove clone in GitHub dir (menu Repository in GitHub Desktop)
+Now, only clone on laptop i
+C:/Users/jkerssemakers/Dropbox/CD_recent/BN_CD20_Sabrina/matlab/CD20_Sabrina
+
+
+%quick:
+git add .
+git commit -m "COMMENT TO DESCRIBE THE INTENTION OF THE COMMIT"
+
+
+
+end: 
+git push origin master
+
+
+
