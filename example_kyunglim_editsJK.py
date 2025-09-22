@@ -20,11 +20,20 @@ import papylio as ta
 from papylio.experiment import Experiment
 from papylio.file import File
 from papylio.movie.movie import Movie
+
+#how to get this one in?
+from papylio.bogus_jk import bgs
+
 mpl.use('Qt5Agg')
 mpl.rcParams['pdf.fonttype'] = 42
 if not 'experiment_path' in locals():
     experiment_path = Path.cwd().parent
 print('done')
+
+#%% cell 1c: tryouts
+bgs()
+
+
 #%% cell 2: use gui (err):---------------------------------
 #from papylio.gui.start import start_gui
 #start_gui()
