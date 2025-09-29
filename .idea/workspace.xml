@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/00_introduction_on_Papylio.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/00_template.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/00_template.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01_getting_started.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/01_getting_started.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/example_kyunglim_editsJK.py" beforeDir="false" afterPath="$PROJECT_DIR$/example_kyunglim_editsJK.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/jacob_mysandbox.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/jacob_mysandbox.ipynb" afterDir="false" />
-    </list>
+    <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -78,7 +71,7 @@
       <workItem from="1758524730873" duration="5046000" />
       <workItem from="1758702929442" duration="17000" />
       <workItem from="1758703057835" duration="68000" />
-      <workItem from="1759135500755" duration="9541000" />
+      <workItem from="1759135500755" duration="9959000" />
     </task>
     <servers />
   </component>
