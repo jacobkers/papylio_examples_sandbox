@@ -32,7 +32,6 @@ print('done')
 from papylio.bogus_jk import bgs
 bgs()
 
-
 #%% cell 2: use gui:---------------------------------
 # note: either run cell 3 or this one (the "Experiment" call clashes with
 #calling the gui

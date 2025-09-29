@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/00_introduction_on_Papylio.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_template.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/00_template.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_getting_started.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/01_getting_started.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/example_kyunglim_editsJK.py" beforeDir="false" afterPath="$PROJECT_DIR$/example_kyunglim_editsJK.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/jacob_mysandbox.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/jacob_mysandbox.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,26 +28,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.example_kyunglim_editsJK.executor": "Run",
-    "Python.example_papylio.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/jkerssemakers/OneDrive - Delft University of Technology/Documents/GitHub/papylio_notebooks_jk",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.example_kyunglim_editsJK.executor&quot;: &quot;Run&quot;,
+    &quot;Python.example_papylio.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jkerssemakers/OneDrive - Delft University of Technology/Documents/GitHub/papylio_notebooks_jk&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\jkerssemakers\OneDrive - Delft University of Technology\Documents\GitHub\papylio_notebooks_jk" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -67,6 +76,9 @@
       <workItem from="1758524171084" duration="125000" />
       <workItem from="1758524653518" duration="26000" />
       <workItem from="1758524730873" duration="5046000" />
+      <workItem from="1758702929442" duration="17000" />
+      <workItem from="1758703057835" duration="68000" />
+      <workItem from="1759135500755" duration="9541000" />
     </task>
     <servers />
   </component>
