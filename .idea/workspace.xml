@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/molecule_localization.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -81,7 +81,7 @@
       <workItem from="1759825636762" duration="802000" />
       <workItem from="1759841934637" duration="3153000" />
       <workItem from="1759910486353" duration="286000" />
-      <workItem from="1760516686479" duration="2122000" />
+      <workItem from="1760516686479" duration="2491000" />
     </task>
     <servers />
   </component>
