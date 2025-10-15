@@ -6,7 +6,20 @@ Here I collect notebooks that follow closely the Papylio steps as described http
 
 They are written on early-user level, so steps are explained and user tips are provided.
 
-I also collect my own questions here
+order of work:
+getting started
+user guide:
+* Channel mapping
+* Background subtraction
+* Molecule localization
+* Trace extraction
+* Trace visualization
+* Trace selection
+* Trace classification
+* Hidden Markov modelling
+* Dwell time analysis
+
+
 
 
 
