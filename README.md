@@ -11,7 +11,7 @@ getting started
 user guide:
 * Channel mapping
 * Background subtraction
-Molecule localization
+~~ Molecule localization
 Trace extraction
 Trace visualization
 Trace selection
