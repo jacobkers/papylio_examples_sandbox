@@ -1,3 +1,23 @@
+
+# Notes userAS
+# type of data by file name:
+# Donor channel only - ch 2,3,6,7
+# Acceptor only - ch4, ch8
+# FRET- ch1, ch5
+#
+# sorted dataset:
+# --> split these experiments into separate dirs.,
+# in N:\tnw\BN\Shared\Jacob\Archana_dataset
+# subdirectories contain data and papylio scripts
+#
+#
+#
+# note: plots are saved in auto-created 'Save' plot, IF you press 'S'
+# note: select-by-string (as in, 'ch2|ch4')
+#
+# to do: walk the associated scripts to see what happens
+
+
 import os
 
 import papylio as pp
@@ -7,25 +27,29 @@ from scipy.optimize import curve_fit
 
 
 ### Experiment import
-exp = pp.Experiment(r'D:\Data\Microscopy TIRS\20251217_ThermoSPARXS_controls')
-exp =pp.Experiment(r'N:\tnw\BN\Shared\Archana_N\Microscopy TIR-S\20251217_ThermoSPARXS_controls')
+exp = pp.Experiment(r'C:\anypath')
+exp =pp.Experiment(r'C:\anypath')
 exp.print_files()
-
 
 ### Emission channel mapping
 mapping_file_index = 34
 mapping_file = exp.files[mapping_file_index]
+
 mapping_file.perform_mapping()
 
 figure, axis = mapping_file.show_image(vmin=0, vmax=400,  cmap='gray')
 mapping_file.mapping.show(axis=axis, show_source=True)
 
-### File selection by name keys
+
+
+### File selection
 file_selection = exp.files[3:23]  # Selection of files: change to the desired file range
 file_selection = exp.files.select('ch1|ch5') #FRET
+
 file_selection = exp.files.select('ch4|ch8') #Atto647N
 
 # Set as single channel
+
 for file in file_selection:
     file.movie.channels = file.movie.channels[1:]
     file.movie.channel_arrangement = np.array([[[0, ]]])
@@ -33,9 +57,13 @@ for file in file_selection:
 file_selection = exp.files.select('ch2|ch3|ch6|ch7') #Cy3B
 
 # Set as single channel
+
 for file in file_selection:
     file.movie.channels = [file.movie.channels[0]]
     file.movie.channel_arrangement = np.array([[[0]]])
+
+
+
 
 ### Background subtraction
 file_selection.serial.movie.determine_spatial_background_correction()
@@ -46,7 +74,7 @@ test_file.find_coordinates()
 test_file.show_coordinates_in_image(vmax=100)
 test_file.extract_traces()
 
-#Visualise FRET traces
+#Visualise FRET tarces
 test_file.show_traces(plot_variables=['intensity', 'FRET'],
                      ylims=[(-100, 1800), (-0.5, 1.5)],
                      colours=[('green', 'red'), ('blue')])
@@ -62,6 +90,7 @@ file_selection.find_coordinates()
 
 ### Trace extraction
 file_selection.extract_traces()
+#
 
 #Intensity histograms
 test_file = file_selection[0]
@@ -80,6 +109,7 @@ intensity_total_maximum_threshold = 1500
 intensity_green_minimum_threshold = 120
 
 #For one test file
+
 test_file = file_selection[0]
 for test_file in file_selection:
     intensity_total_maximum_threshold = 1500
@@ -106,6 +136,7 @@ for test_file in file_selection:
     test_file.set_variable(classification, name='classification_donor_active', dims=('molecule','frame'))
     test_file.apply_classifications(classification_donor_active=-1)
 
+
 ### ### classification plot
 test_file = file_selection[7]  # Change number to the desired file number
 test_file.show_traces(plot_variables=['intensity_total', 'intensity', 'FRET', 'classification_donor_active'],
@@ -115,20 +146,24 @@ test_file.show_traces(plot_variables=['intensity_total', 'intensity', 'FRET', 'c
 ### Hidden Markov modelling
 def classification_function(test_file):
     test_file.classify_hmm(variable='FRET', level='molecule')
+
     test_file.apply_selections(['selection_intensity_total'])
     test_file.apply_classifications(classification_donor_active=-1, classification_hmm=[None, 0, 1])
 
-### ### classification plots
+### ### classification plot
 test_file = file_selection[0]  # Change number to the desired file number
 test_file.show_traces(plot_variables=['intensity_total', 'intensity', 'FRET', 'classification_donor_active', 'classification_hmm', 'classification'],
                      ylims=[(0, 1000), (0, 1000), (0, 1),  (-0.5, 1.5),  (-2.5, 1.5), (-2.5, 1.5)],
                      colours=[('k'), ('green', 'red'), ('blue'), ('k'), ('k'), ('k')])
+
 test_file.show_traces(plot_variables=['intensity', 'FRET', 'classification_donor_active', 'classification_hmm', 'classification'],
                      ylims=[(0, 1000), (0, 1),  (-0.5, 1.5),  (-2.5, 1.5), (-2.5, 1.5)],
                      colours=[('green', 'red'), ('blue'), ('k'), ('k'), ('k')])
 
 ##### plot FRET histogram and intensity vs FRET correlation
+
 test_file.FRET.plot.hist(bins=100, range=(0,1.5), ylim=(0,10000));plt.xlabel("FRET"); plt.ylabel("Count"); plt.title("FRET Histogram"); plt.show()
+
 plt.scatter(test_file.FRET, test_file.intensity_total, s=5, alpha=0.5)
 plt.xlabel("FRET")
 plt.ylabel("Intensity (a.u.)")
@@ -138,6 +173,7 @@ plt.ylim(0, 2000)
 plt.show()
 
 ##### plot FRET histogram and intensity vs FRET correlation FOR Selected molecules only
+
 test_file.FRET[test_file.selected].plot.hist(bins=100, range=(0,1.5)); plt.ylim(0,10000); plt.xlabel("FRET"); plt.ylabel("Count"); plt.title("FRET Histogram (Selected Molecules)"); plt.show()
 
 plt.scatter(
@@ -181,10 +217,11 @@ for file in file_selection:
 ### Hidden Markov modelling
 def classification_function(test_file):
     file.classify_hmm(variable='FRET')
+
     file.apply_selections(['selection_intensity_total'])
     file.apply_classifications(classification_donor_active=-1, classification_hmm=[None, 0, 1])
 
-### classification plot
+### ### classification plot
 test_file = file_selection[0]  # Change number to the desired file number
 test_file.show_traces(plot_variables=['intensity_total', 'intensity', 'FRET', 'classification_donor_active', 'classification_hmm', 'classification'],
                      ylims=[(0, 1500), (0, 1500), (0, 1),  (-0.5, 1.5),  (-2.5, 1.5), (-2.5, 1.5)],
