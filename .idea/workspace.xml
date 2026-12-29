@@ -5,29 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/GIT_vesicles_TIPS &amp; TRICKS.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/00_introduction_on_Papylio.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/00_template.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/background_subtraction.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/channel_mapping.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/example_Ivo_20250804_intro_day.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/getting_started.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/jacob_edu.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/molecule_localization.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_notebooks/sparx_singlemolecule_docs.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/20251222_dwell time analysis - papylio.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/20251222_dwell time analysis_notes Archana.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/Archana 01 Single molecule analysis_Used green channel_check line 23.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/Archana 01 Single molecule analysis_Used green channel_check line 23_jk.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/Archana_00 Single molecule analysis_1_Used only Red channel_ check line_24.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/cheatsheet_pycharm.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_ivo_jacobs_intro.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_ivo_jacobs_intro.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_joao_Ch01-01.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_papylio.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_papylio_default.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/example_papylio_for_quickedit.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/jacob_tools.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_1_Used only Red channel.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_1_Used only Red channel.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_Used green channel.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_Used green channel.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS_example_dwell time analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS_example_dwell time analysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_default.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_default.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_quickedit.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_quickedit.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_basics.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_basics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V1_compatible/example_papylio_for_quickedit.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V1_compatible/example_papylio_for_quickedit.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

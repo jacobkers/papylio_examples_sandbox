@@ -3,8 +3,9 @@ import numpy as np
 import importlib
 #importlib.reload(pp.file)
 
+mainPath = r'C:\anypath'
+exp = pp.Experiment(mainPath)
 
-exp = pp.Experiment(r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\Documents\GitHub\Papylio example dataset_flat_v1')
 exp.channels = ['donor', 'acceptor']
 test_file=exp.files[1]
 file_selection = exp.files.select('SSH')

@@ -1,14 +1,8 @@
 import papylio as pp
 import numpy as np
 import importlib
-#importlib.reload(pp.file)
-    #Ivo HJ default mini version:
-#exp = pp.Experiment(r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\Documents\GitHub\papylio_testdata_mini')
-    #Ziming test, 20-10-26
-#exp = pp.Experiment(r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\ChJ_Data_In\Ziming check\WZ20261019-Sigmacote-200ug mL BSA-biotin-Pluronic-Strep-ProG-333nM rituximab-125X 1a MM-100 350 100%\images\RAW_DATA')
-    #Ziming test, 20-10-26
-exp = pp.Experiment(r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\ChJ_Data_In\Ziming check\WZ20260930-Gasket-25X 2a-Sigmacote-PBST-Background-100 150 100%\images\RAW_DATA')
-
+mainPath = r'C:\anypath'
+exp = pp.Experiment(mainPath)
 
 test_file=exp.files[1]
 file_selection = exp.files.select('image_')

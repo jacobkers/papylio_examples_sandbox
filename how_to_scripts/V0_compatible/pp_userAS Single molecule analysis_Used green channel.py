@@ -4,8 +4,7 @@ import papylio as pp
 import numpy as np
 
 
-#experiment_path = Path(r'D:\Data\SPARXS\20260519_ThermoSPARXS_Cy3B')
-experiment_path = Path(r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\Documents\GitHub\Papylio example single_channel')
+#experiment_path = Path(r'C:\anypath')
 exp = pp.Experiment(experiment_path)
 exp.print_files()
 

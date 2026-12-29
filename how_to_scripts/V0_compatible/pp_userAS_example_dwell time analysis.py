@@ -27,7 +27,6 @@ from scipy.optimize import curve_fit
 
 
 ### Experiment import
-exp = pp.Experiment(r'C:\anypath')
 exp =pp.Experiment(r'C:\anypath')
 exp.print_files()
 

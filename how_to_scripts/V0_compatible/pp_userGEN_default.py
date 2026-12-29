@@ -2,7 +2,7 @@ import papylio as pp
 
 # Experiment import
 #exp = pp.Experiment()
-mainPath = r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\Documents\GitHub\Papylio example dataset'
+mainPath = r'C:\anypath'
 exp = pp.Experiment(mainPath)
 exp.print_files()
 

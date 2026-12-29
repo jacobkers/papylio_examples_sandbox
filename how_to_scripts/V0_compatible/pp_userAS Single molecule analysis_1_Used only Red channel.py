@@ -13,7 +13,7 @@ import seaborn as sns
 from papylio.plugins.sequencing.sequence_generation import generate_sequences
 import os
 
-experiment_path = Path(r'C:\Data\SPARXS\20260608_7N_DNAmismatch')
+experiment_path = r'C:\anypath'
 exp = pp.Experiment(experiment_path)
 exp.print_files()
 

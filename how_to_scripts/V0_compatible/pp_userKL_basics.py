@@ -39,10 +39,10 @@ from papylio.gui.start import start_gui
 start_gui()
 
 #%% cell 3: Experiment import
-#mainPath = r'D:\02 KyungLim_D\250909'
-mainPath = r'C:\Users\jkerssemakers\OneDrive - Delft University of Technology\ChJ_recent\Papylio example dataset'
 #load experiment:
-exp = ta.Experiment(mainPath)
+mainPath = r'C:\anypath'
+exp = pp.Experiment(mainPath)
+
 #print all the files:
 exp.print_files()
 #info testdata:
