@@ -1,4 +1,17 @@
-# this scripts is a slightly edited version of the basic 'Example' script as it comes with Papylio.
+"""
+Purpose:
+    Basic example of a Papylio analysis workflow, slightly edited
+
+Papylio version:
+    V0
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
+
+#
 # Jacob'25
 
 #%% cell 1: setup local -------------------------

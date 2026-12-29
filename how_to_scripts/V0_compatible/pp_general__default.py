@@ -1,3 +1,18 @@
+"""
+Purpose:
+    example of a Papylio analysis workflow.
+
+Papylio version:
+    V0
+
+Type:
+    User example: a more exploratory version, with successive changes to selections and settings.
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
 import papylio as pp
 
 # Experiment import

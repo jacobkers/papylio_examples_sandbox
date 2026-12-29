@@ -1,15 +1,27 @@
+"""
+Purpose:
+    Example of a full Papylio analysis workflow.
+
+Papylio version:
+    V0
+
+Type:
+    User example of a full analysis flow
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
+
+
 #%% cell 1: setup local -------------------------
 # set up autoreload on all files
 #%load_ext autoreload
 #%autoreload 2
 import sys
 import os
-# Build path to utils/
-module_dir = os.path.abspath(os.path.join("..", "papylio_kers"))
-# Add to sys.path
-if module_dir not in sys.path:
-    sys.path.append(module_dir)
-print(module_dir)
+
 
 #%% cell 1b: Import & settings
 import numpy as np

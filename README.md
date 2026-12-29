@@ -11,9 +11,16 @@ This repository is intended as a sandbox for sharing and exploring code snippets
 
 **Guiding principle:** Whenever possible, solutions should follow the established conventions, methods, and workflows described in the official Papylio documentation [1].
 
+# On compatibility
+
+V0: these scripts and notebooks were used with Papylio versions up to release v0.13.1 (see [2])
+V1: (in progress) will contain notebooks and scripts for v1 upward. 
+For V1 versions of Papylio, functions are called in a slightly different way but overall structure is similar to those in V0.
+
 ## Reference
 
 [1] [Papylio documentation](https://papylio.readthedocs.io/en/stable/)
+[2] [Papylio](https://github.com/Chirlmin-Joo-lab/papylio)
 
 
 

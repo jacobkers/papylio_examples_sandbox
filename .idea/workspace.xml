@@ -5,12 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="975cca97-9d6a-4c80-b6ae-54d3b6ea7278" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_1_Used only Red channel.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_1_Used only Red channel.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_Used green channel.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS Single molecule analysis_Used green channel.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS_example_dwell time analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userAS_example_dwell time analysis.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_default.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_default.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_quickedit.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_quickedit.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_basics.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_basics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_basic.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_general_basic.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_default.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_general__default.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userGEN_quickedit.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_general__quickedit.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userJK_introcourse.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userJK_introcourse.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_basics.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V0_compatible/pp_userKL_full.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/how_to_scripts/V1_compatible/example_papylio_for_quickedit.py" beforeDir="false" afterPath="$PROJECT_DIR$/how_to_scripts/V1_compatible/example_papylio_for_quickedit.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

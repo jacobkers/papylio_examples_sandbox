@@ -1,3 +1,19 @@
+
+"""
+Purpose:
+    Basic example of a Papylio analysis workflow.
+
+Papylio version:
+    V1
+
+Type:
+    General example. V1 versions need more specific function arguments and more initial definitions to be set
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
 import papylio as pp
 import numpy as np
 import importlib

@@ -1,4 +1,19 @@
 
+"""
+Purpose:
+    Basic example of a Papylio analysis workflow.
+
+Papylio version:
+    V0
+
+Type:
+    General example with some plotting
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
 # Experiment import
 exp = pp.Experiment()
 exp.print_files()

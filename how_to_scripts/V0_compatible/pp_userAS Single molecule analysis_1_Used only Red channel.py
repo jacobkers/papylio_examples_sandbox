@@ -1,3 +1,19 @@
+"""
+Purpose:
+    Basic example of a Papylio analysis workflow.
+
+Papylio version:
+    V0
+
+Type:
+     User example with specific selection steps and single-channel use
+
+Notes:
+    Adapt the experiment path and file selection before running.
+"""
+
+
+
 # Import statements
 from pathlib2 import Path
 import papylio as pp
