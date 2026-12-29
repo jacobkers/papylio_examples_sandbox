@@ -121,7 +121,8 @@ else:
 
 test_file.show_traces(plot_variables=['intensity'],
                           ylims=[(0, 35000)],
-                          colours=[('green', 'red')])
+                          colours=[('green')])
+
 
 # ============================================================
 # 8. PLOT INTENSITY HISTOGRAM
