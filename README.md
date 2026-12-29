@@ -9,6 +9,8 @@ The collection includes:
 
 This repository is intended as a sandbox for sharing and exploring code snippets, scripts, and analysis workflows. It also serves as a resource for AI-assisted coding and prompting.
 
+
+
 An effort is done to label scripts as following:
 
 * General example - intended to be adapted and run as-is to demonstrate work flows.
@@ -16,6 +18,22 @@ An effort is done to label scripts as following:
 * Reference / exploratory- useful and explorative code, not necessarily runnable without substantial adaptation.
 
 **Guiding principle:** Whenever possible, solutions should follow the established conventions, methods, and workflows described in the official Papylio documentation \[1].
+
+
+
+A typical prompt could read:
+
+"
+
+Please give me a python script using Papylio release V0.13.1 that allows me to work with \[specify type of data, e.g single-channel etc] up to \[specify for example a downstream output plot]
+
+Use either the formal documentation (leading) https://papylio.readthedocs.io/en/stable OR
+
+info from the 'papylio\_sandbox' https://github.com/jacobkers/papylio\_examples\_sandbox
+
+”
+
+
 
 # On compatibility
 
