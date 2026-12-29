@@ -5,6 +5,9 @@ Purpose:
 Papylio version:
     V0
 
+Type:
+     General example
+
 Notes:
     Adapt the experiment path and file selection before running.
 """
@@ -17,12 +20,6 @@ Notes:
 #%% cell 1: setup local -------------------------
 import sys
 import os
-# Build path to utils/
-module_dir = os.path.abspath(os.path.join("..", "papylio_kers"))
-# Add to sys.path
-if module_dir not in sys.path:
-    sys.path.append(module_dir)
-print(module_dir)
 
 #%% cell 1: Import & settings
 import papylio as pp

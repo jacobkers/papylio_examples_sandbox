@@ -20,7 +20,7 @@ import papylio as pp
 import numpy as np
 
 
-#experiment_path = Path(r'C:\anypath')
+experiment_path = Path(r'C:\anypath')
 exp = pp.Experiment(experiment_path)
 exp.print_files()
 

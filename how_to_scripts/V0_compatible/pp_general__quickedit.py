@@ -6,7 +6,7 @@ Papylio version:
     V0
 
 Type:
-    General example, basic setup
+    General example of basic setup
 
 Notes:
     Adapt the experiment path and file selection before running.

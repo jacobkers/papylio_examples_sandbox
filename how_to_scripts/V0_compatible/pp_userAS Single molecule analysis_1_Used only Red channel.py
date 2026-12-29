@@ -15,17 +15,8 @@ Notes:
 
 
 # Import statements
-from pathlib2 import Path
 import papylio as pp
-import matplotlib.pyplot as plt
-import tqdm
 import numpy as np
-import xarray as xr
-import random
-import matplotlib as mpl
-import sys
-import joblib
-import seaborn as sns
 from papylio.plugins.sequencing.sequence_generation import generate_sequences
 import os
 

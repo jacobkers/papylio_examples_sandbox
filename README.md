@@ -9,6 +9,11 @@ The collection includes:
 
 This repository is intended as a sandbox for sharing and exploring code snippets, scripts, and analysis workflows. It also serves as a resource for AI-assisted coding and prompting.
 
+An effort is done to label scripts as following:
+- General example - intended to be adapted and run by other users.
+- User example - a real solution to a particular analysis problem.
+- Reference / exploratory- useful and explorative code, not necessarily runnable without substantial adaptation.
+
 **Guiding principle:** Whenever possible, solutions should follow the established conventions, methods, and workflows described in the official Papylio documentation [1].
 
 # On compatibility

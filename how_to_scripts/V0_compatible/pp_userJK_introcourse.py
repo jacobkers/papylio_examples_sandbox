@@ -7,12 +7,16 @@ Papylio version:
     V0
 
 Type:
-    General example with some plotting
+    Reference / exploratory
 
 Notes:
     Adapt the experiment path and file selection before running.
 """
 
+
+
+
+import papylio as pp
 
 # Experiment import
 exp = pp.Experiment()

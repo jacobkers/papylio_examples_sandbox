@@ -6,7 +6,7 @@ Papylio version:
     V0
 
 Type:
-    User example: a more exploratory version, with successive changes to selections and settings.
+    General example of flow up to histogram plotting
 
 Notes:
     Adapt the experiment path and file selection before running.
