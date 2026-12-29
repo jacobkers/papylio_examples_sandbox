@@ -17,8 +17,8 @@ Notes:
 import papylio as pp
 import numpy as np
 import importlib
-mainPath = r'C:\anypath'
-exp = pp.Experiment(mainPath)
+
+exp = pp.Experiment()
 
 test_file=exp.files[1]
 file_selection = exp.files.select('image_')

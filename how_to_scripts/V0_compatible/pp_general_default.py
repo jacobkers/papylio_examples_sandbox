@@ -17,8 +17,8 @@ import papylio as pp
 
 # Experiment import
 #exp = pp.Experiment()
-mainPath = r'C:\anypath'
-exp = pp.Experiment(mainPath)
+
+exp = pp.Experiment()
 exp.print_files()
 
 test_file=exp.files[1]
