@@ -9,6 +9,7 @@ Type:
     User example with specific selection steps
 Notes:
     Adapt the experiment path and file selection before running.
+    Source: user AS, august 2026
 """
 
 

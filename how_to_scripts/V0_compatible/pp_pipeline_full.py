@@ -10,6 +10,8 @@ Type:
 
 Notes:
     Adapt the experiment path and file selection before running.
+    Source: user KLP, 2025
+
 """
 
 

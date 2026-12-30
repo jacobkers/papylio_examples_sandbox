@@ -11,6 +11,7 @@ Type:
 
 Notes:
     Adapt the experiment path and file selection before running.
+    Source: intro user JK, 2025
 """
 
 
