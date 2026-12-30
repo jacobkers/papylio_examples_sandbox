@@ -23,14 +23,13 @@ An effort is done to label scripts as following:
 
 A typical prompt could read:
 
------------------------------
+______________________________
 
 Please give me a python script using Papylio release V0.13.1 that allows me to work with \[specify type of data, e.g single-channel etc] up to \[specify for example a downstream output plot]
 
 Use either the formal documentation (leading) https://papylio.readthedocs.io/en/stable OR
-
 info from the 'papylio\_sandbox' https://github.com/jacobkers/papylio\_examples\_sandbox
----------------------------
+____________________________
 
 
 
