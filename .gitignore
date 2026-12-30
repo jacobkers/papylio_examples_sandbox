@@ -1,0 +1,25 @@
+# Project docs
+*.ppt*
+*.doc*
+*.xls*
+*.pdf
+*.ai
+
+*.zip
+*.tif
+*.tiff
+*.jpeg
+*.jpg
+*.dxf
+
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Other
+*.asv
+*collect_code*
+
